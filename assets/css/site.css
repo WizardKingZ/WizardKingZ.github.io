@@ -178,6 +178,8 @@ a.card:hover h3{text-decoration:underline}
 .post-aside{flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:22px}
 @media (min-width:1000px){.post-aside{position:sticky;top:60px}}
 .post-foot{max-width:740px;margin-top:34px;border-top:2px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;gap:20px}
+.coffee{margin:0;font-size:15px;color:var(--ink-2)}
+.coffee a{color:var(--pc,var(--accent));font-weight:600;text-underline-offset:2px}
 .author{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .author img{width:56px;height:56px;border-radius:50%;object-fit:cover}
 .prevnext{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
