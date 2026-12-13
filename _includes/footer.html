@@ -9,7 +9,7 @@
       {%- if site.x %}<a href="https://x.com/{{ site.x }}">X</a>{% endif %}
       {%- if site.substack %}<a href="https://substack.com/@{{ site.substack }}">Substack</a>{% endif %}
       {%- if site.email %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
-      {%- if site.buymeacoffee %}<a href="https://buymeacoffee.com/{{ site.buymeacoffee }}">Buy me a coffee</a>{% endif %}
+      {%- if site.buymeacoffee %}<a class="coffee-btn" href="https://buymeacoffee.com/{{ site.buymeacoffee }}"><span aria-hidden="true">☕</span> Buy me a coffee</a>{% endif %}
     </nav>
   </div>
 </footer>
