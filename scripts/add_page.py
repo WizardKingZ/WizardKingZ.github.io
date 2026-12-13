@@ -21,7 +21,7 @@ import sys
 
 PILLARS = {"investing": "Investing", "academic": "Academic", "culture": "Culture", "sports": "Sports"}
 DATA = "_data/standalone.yml"
-SITE = "https://wizardkingz.github.io"
+SITE = "https://johnewzhang.com"
 STRIP = ('<script src="/assets/js/return-strip.js" data-section="{section}" '
          'data-section-url="/{pillar}/" data-title="{title}"{note} defer></script>')
 
